@@ -1,0 +1,49 @@
+# What to track and what not to track
+# Efficient logging: will instead only log if there is a change in whatever value
+stats:
+  player:
+    enabled: true
+    efficientLogging: true
+  status:
+    enabled: true
+    efficientLogging: false
+  motd:
+    enabled: false
+    efficientLogging: true
+  version:
+    enabled: false
+    efficientLogging: true
+  icon:
+    enabled: false
+    efficientLogging: true
+  eula:
+    enabled: false
+    efficientLogging: true
+
+
+# How long to wait before checking the server again
+# Lower limit of 60
+interval: 60.0
+
+# The IP of the Minecraft Server you want to monitor
+host: 'example.com'
+
+# The port of the Minecraft server you want to monitor
+port: 25565
+
+# Whether to enable query checks
+# Might run slightly faster with false
+query: false
+
+# How long to wait for a reply from the server before assuming it is offline
+# Might run faster with lower values, however will also become less accurate
+timeout: 5.0
+
+# Whether to join the server if the pinged player list doesn't list all of the players
+joinFallback: false
+
+# Whether the server is cracked (will not require microsoft authentication)
+joinCracked: false
+
+# What version to join the server with
+joinVersion: '1.21.11'
