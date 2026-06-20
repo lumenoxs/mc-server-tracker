@@ -1,0 +1,49 @@
+# what to track and what not to track
+# efficient logging: will instead only log if there is a change in whatever value
+stats:
+  player:
+    enabled: true
+    efficientLogging: true
+  status:
+    enabled: true
+    efficientLogging: false
+  motd:
+    enabled: false
+    efficientLogging: true
+  version:
+    enabled: false
+    efficientLogging: true
+  icon:
+    enabled: false
+    efficientLogging: true
+  eula:
+    enabled: false
+    efficientLogging: true
+  # if any of the below are enabled, it will also check the query
+  # this might affect performance slightly
+  software:
+    enabled: false
+    efficientLogging: true
+  mods:
+    enabled: false
+    efficientLogging: true
+  plugins:
+    enabled: false
+    efficientLogging: true
+
+# how long to wait before checking the server again
+# lower limit of 60
+interval: 60.0
+
+# how long to wait for a reply from the server before assuming it is offline
+# might run faster with lower values, however will also become less accurate
+timeout: 5.0
+
+# whether to join the server if the pinged player list doesn't list all of the players
+joinFallback: false
+
+# whether the server is cracked (will not require microsoft authentication)
+joinCracked: false
+
+# what version to join the server with
+joinVersion: '1.21.11'

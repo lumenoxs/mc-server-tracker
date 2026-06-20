@@ -1,2 +1,17 @@
-servers:
-  - exampleserver
+# these servers will have their config defined as servername.yml
+custom-servers:
+ - exampleserver
+
+# these servers will have their config defined as global.yml
+default-servers:
+ - host: exampleserver.com
+   port: 25565
+ - host: exampleserver2.com
+   port: 25565
+
+# how many seconds to seperate pinging each server
+interval: 1.0
+
+# will automatically calculate the best interal based on the amount of servers
+# if you are tracking 50+ servers, it is highly recommended to enable this, otherwise you will likely hit rate limits
+autoInterval: false
